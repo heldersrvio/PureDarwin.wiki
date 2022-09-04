@@ -24,7 +24,7 @@ make or become hard or harder : [ intrans. ] _wait for the glue to harden_ | [ t
 </span>
 
 See above, you have been warned in <span style="color:rgb(255,0,0)">red</span>.
-Also, take a look at [Legal](../legal.html) page.
+Also, take a look at [Legal](Legal) page.
 <span style="color:rgb(176,189,204)">
 </span>
 <span style="color:rgb(176,189,204)">
