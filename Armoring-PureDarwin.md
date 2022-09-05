@@ -117,7 +117,7 @@ System startup
 --------------
 ### Extensible Firmware Interface (EFI)
 EFI determines which partition or disk to load. It also determines whether the user can enter (or not) in singe-user mode.
-More information in [efiboot](../developers/booting/efiboot.html), [boot](../developers/booting/boot.html) and [the boot process](../developers/booting.1.html) pages.
+More information in [efiboot](efiboot), [boot](boot) and [the boot process](The_boot_process) pages.
 
 Creating an EFI password disables:
 -   the single-user mode
@@ -439,7 +439,7 @@ FIXME
 FIXME
 ### Users & accounts
 #### Creating user account
-Some scripts as `pd_adduser' or `pd_injectuser', or the more regular `dscl' and `passwd' binaries can be used in order to create and manage user accounts. See [Download](../downloads.html) page and [User management](../users/users.1.html) page.
+Some scripts as `pd_adduser' or `pd_injectuser', or the more regular `dscl' and `passwd' binaries can be used in order to create and manage user accounts. See [Download](Downloads) page and [User management](User_management) page.
 #### Reset a user's password in single user mode
 Boot into single user mode. Replace username with the targeted user and password with the desired password, then:
 
@@ -451,7 +451,7 @@ Boot into single user mode. Replace username with the targeted user and passwor
 </span>
 Then reboot, or relaunch DirectoryServices.
 
-Note that you can also use [pd_injectuser](../downloads.html) to recreate a user account, including his password.
+Note that you can also use [pd_injectuser](Downloads) to recreate a user account, including his password.
 
 <span><span style="font-family:courier new,monospace"><span style="font-size:small">/usr/local/sbin/pd_injectuser</span></span></span>
 <span style="font-weight:bold"><span style="font-weight:normal"></span></span>
@@ -656,7 +656,7 @@ To increase the level of debugging:
 <span style="font-family:courier new,monospace">sudo launchctl log level debug Password: ********</span>
 
 FIXME
-See [launchd](../developers/booting/launchd.html) page.
+See [launchd](launchd) page.
 #### Enable lookupd debugging
 <span style="font-family:courier new,monospace">sudo dscl . create /dsRecTypeStandard:Config/lookupd Debug YES</span>
 <span style="font-family:courier new,monospace">sudo dscl . create /dsRecTypeStandard:Config/lookupd Trace YES</span>
@@ -710,12 +710,12 @@ Identify files used by an application at launchtime:
 FIXME
 #### DTrace {style="margin-top:10px;margin-bottom:10px;color:rgb(0,0,0);margin-left:10px;margin-right:0px"}
 <span style="font-family:Helvetica"><span style="font-size:small">The generic front-end to the DTrace facility is a powerfull dynamic debugger and analysis tool.
-See the [DTrace](dtrace.html) page.</span></span>
+See the [DTrace](DTrace) page.</span></span>
 
 
 ### Recompiling XNU
 FIXME
-See [The XNU kernel](../developers/xnu.1.html) page.
+See [The XNU kernel](XNU,_the_kernel) page.
 #### Usefull MacPorts
 <span style="font-family:courier new,monospace">kernel-tools sysutils/kernel-tools 8J2135 Tools required to build xnu for Intel
 gcc_select sysutils/gcc_select 0.1 Switch the default compiler
@@ -821,7 +821,7 @@ Network
 ### ifconfig
 Use a restrictive netmask.
 ### Detecting promiscuous mode
-Several ways exist to detect promiscuous mode (potential running sniffer), you can use [DTrace](dtrace.html), simply parse `ifconfig' or even run a sniffer.
+Several ways exist to detect promiscuous mode (potential running sniffer), you can use [DTrace](DTrace), simply parse `ifconfig' or even run a sniffer.
 Without promisc mode, ifconfig looks like
 <span style="font-family:courier new,monospace"><span style="font-size:small">/sbin/ifconfig en0</span></span>
 <span style="font-family:courier new,monospace"><span style="color:rgb(102,102,102)"><span style="font-size:small">en0: flags=8863&lt;UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST&gt; mtu 1500</span></span></span>
