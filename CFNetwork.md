@@ -17,8 +17,8 @@ Also included is the <span style="font-style:italic">CarbonCore.framework</span
 Code written, compiled and linked to CoreServices on OS X will run successfully on PureDarwinXmas.
 The CFNetService type (the only part tested so far) operates correctly.
 
-This software is covered by the [APSL](../legal/apsl.html).
+This software is covered by the [APSL](APSL).
 
 #### Resources
 
-Apple [Introduction to CFNetwork Programming Guide](http://developer.apple.com/DOCUMENTATION/Networking/Conceptual/CFNetwork/Introduction/chapter_1_section_1.html)
+Apple [Introduction to CFNetwork Programming Guide](https://developer.apple.com/library/archive/documentation/Networking/Conceptual/CFNetwork/Introduction/Introduction.html)
