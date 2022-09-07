@@ -53,7 +53,7 @@ Somebody needs to fix that (**TODO:** add `darwinbuild`)
 
 ### Compiling Darwinbuild in a PureDarwin chroot
 
-See [Deploying MacPorts on PureDarwin](../macports/macportsonpuredarwin.html) for some prerequisites (gcc stuff and some usefull dev tools).
+See [Deploying MacPorts on PureDarwin](Deploying_MacPorts_on_PureDarwin) for some prerequisites (gcc stuff and some usefull dev tools).
 
 ```
 cd /Volumes/PureDarwin
